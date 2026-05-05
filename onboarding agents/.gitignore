@@ -1,0 +1,8 @@
+node_modules/
+dist/
+output/
+prototype/node_modules/
+prototype/dist/
+.DS_Store
+*.log
+hrms/

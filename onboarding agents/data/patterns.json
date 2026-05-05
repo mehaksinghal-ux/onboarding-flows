@@ -1,0 +1,196 @@
+{
+  "patterns": [
+    {
+      "id": "PT_AUTH_01",
+      "name": "OTP Verification",
+      "category": "authentication",
+      "description": "User verifies identity using OTP (phone/email)",
+      "used_in": ["Transporter Dashboard", "Delivery One", "Partner App"],
+      "notes": "Often used sequentially, increases friction if stacked"
+    },
+    {
+      "id": "PT_AUTH_02",
+      "name": "Auto-fetch from Government IDs",
+      "category": "data_handling",
+      "description": "System fetches user data from Aadhaar, PAN, GST",
+      "used_in": ["Transporter Dashboard", "HRMS Adhoc", "UCP (GST flow)"],
+      "notes": "Drastically reduces onboarding time when implemented correctly"
+    },
+    {
+      "id": "PT_STRUCT_01",
+      "name": "Multi-step Stepper Flow",
+      "category": "structure",
+      "description": "Onboarding divided into sequential steps with progress",
+      "used_in": ["WMS", "HRMS Offroll"],
+      "notes": "Works well for complex flows but increases perceived effort"
+    },
+    {
+      "id": "PT_STRUCT_02",
+      "name": "Progressive Onboarding",
+      "category": "structure",
+      "description": "User enters system early and completes profile later",
+      "used_in": ["Transporter Dashboard", "UCP"],
+      "notes": "Improves time-to-value"
+    },
+    {
+      "id": "PT_STRUCT_03",
+      "name": "Dashboard-driven Onboarding",
+      "category": "structure",
+      "description": "Onboarding tasks triggered from dashboard CTAs",
+      "used_in": ["Transporter Dashboard", "UCP"],
+      "notes": "Feels less like a form, more like guided setup"
+    },
+    {
+      "id": "PT_STRUCT_04",
+      "name": "Branching Flows",
+      "category": "structure",
+      "description": "Different onboarding paths based on user choice",
+      "used_in": ["Partner App", "Delivery One"],
+      "notes": "Can increase complexity if not controlled"
+    },
+    {
+      "id": "PT_INPUT_01",
+      "name": "Checkbox Multi-select",
+      "category": "input",
+      "description": "User selects multiple options",
+      "used_in": ["WMS", "Partner App"],
+      "notes": "Clear for multi-selection scenarios"
+    },
+    {
+      "id": "PT_INPUT_02",
+      "name": "Radio Single-select",
+      "category": "input",
+      "description": "User selects one option from visible list",
+      "used_in": ["WMS", "Partner App"],
+      "notes": "Better than dropdown for ≤4 options"
+    },
+    {
+      "id": "PT_INPUT_03",
+      "name": "Dropdown Selection",
+      "category": "input",
+      "description": "Collapsed list of selectable options",
+      "used_in": ["WMS"],
+      "notes": "Used even when not ideal (low visibility)"
+    },
+    {
+      "id": "PT_INPUT_04",
+      "name": "Chips Selection",
+      "category": "input",
+      "description": "Visually styled selection options (single/multi unclear)",
+      "used_in": ["Delivery One"],
+      "notes": "Looks modern but can create ambiguity"
+    },
+    {
+      "id": "PT_INPUT_05",
+      "name": "Search within Selection",
+      "category": "input",
+      "description": "Search bar within large option lists",
+      "used_in": ["WMS"],
+      "notes": "Improves usability for large datasets"
+    },
+    {
+      "id": "PT_UI_01",
+      "name": "Info / Helper Boxes",
+      "category": "guidance",
+      "description": "Inline instructions explaining how to fill fields",
+      "used_in": ["WMS"],
+      "notes": "Reduces dependency on external help"
+    },
+    {
+      "id": "PT_UI_02",
+      "name": "Default Pre-selected Values",
+      "category": "guidance",
+      "description": "Fields pre-filled or pre-selected",
+      "used_in": ["WMS"],
+      "notes": "Speeds up repetitive workflows"
+    },
+    {
+      "id": "PT_UI_03",
+      "name": "Progress Indicator",
+      "category": "guidance",
+      "description": "Shows % or steps completed",
+      "used_in": ["Transporter Dashboard"],
+      "notes": "Encourages completion"
+    },
+    {
+      "id": "PT_DATA_01",
+      "name": "Table-based Mapping",
+      "category": "data_handling",
+      "description": "Mapping relationships using tables",
+      "used_in": ["WMS"],
+      "notes": "Useful for complex mappings like channels and warehouses"
+    },
+    {
+      "id": "PT_DATA_02",
+      "name": "Inline Editable Tables",
+      "category": "data_handling",
+      "description": "Editable values directly within table rows",
+      "used_in": ["WMS"],
+      "notes": "Efficient for bulk editing"
+    },
+    {
+      "id": "PT_FLOW_01",
+      "name": "Deferred Onboarding",
+      "category": "flow_control",
+      "description": "Allow users to skip and complete later",
+      "used_in": ["Partner App", "Transporter Dashboard"],
+      "notes": "Important for low readiness users"
+    },
+    {
+      "id": "PT_FLOW_02",
+      "name": "Just-in-time Onboarding",
+      "category": "flow_control",
+      "description": "Ask information only when needed",
+      "used_in": ["Delivery One"],
+      "notes": "Reduces upfront friction"
+    },
+    {
+      "id": "PT_FLOW_03",
+      "name": "Sequential Verification",
+      "category": "flow_control",
+      "description": "Step-by-step verification (phone → email → ID)",
+      "used_in": ["Transporter Dashboard"],
+      "notes": "Can slow down onboarding"
+    },
+    {
+      "id": "PT_SYSTEM_01",
+      "name": "Async Verification State",
+      "category": "system_behavior",
+      "description": "System reviews data after submission",
+      "used_in": ["UCP", "Transporter Dashboard"],
+      "notes": "Needs clear feedback to user"
+    },
+    {
+      "id": "PT_SYSTEM_02",
+      "name": "Cross-system Dependency",
+      "category": "system_behavior",
+      "description": "User required to switch apps or systems",
+      "used_in": ["Partner App", "HRMS Newton"],
+      "notes": "Breaks flow continuity"
+    },
+    {
+      "id": "PT_SYSTEM_03",
+      "name": "Manual Parallel Tracking",
+      "category": "system_behavior",
+      "description": "Use of external tools like Google Sheets",
+      "used_in": ["HRMS Newton"],
+      "notes": "Indicates system gaps"
+    },
+    {
+      "id": "PT_SCALE_01",
+      "name": "High-volume Onboarding",
+      "category": "scale",
+      "description": "Hundreds of users onboarded daily",
+      "used_in": ["HRMS Newton"],
+      "notes": "Requires extreme efficiency"
+    },
+    {
+      "id": "PT_USER_01",
+      "name": "Assisted Onboarding",
+      "category": "user_context",
+      "description": "HR/vendor completes onboarding for user",
+      "used_in": ["HRMS Newton"],
+      "notes": "Needed for low-literacy users"
+    }
+  ]
+}

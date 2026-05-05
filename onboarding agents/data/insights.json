@@ -1,0 +1,76 @@
+{
+  "insights": [
+    {
+      "id": "INS_01",
+      "insight": "Onboarding time can vary from 1 minute to 15 minutes within the same system",
+      "evidence": "HRMS Adhoc vs Offroll flows",
+      "implication": "Inefficiency is caused by design decisions, not system limitations"
+    },
+    {
+      "id": "INS_02",
+      "insight": "Auto-fetching data is the single biggest factor in reducing onboarding time",
+      "evidence": "Adhoc onboarding vs Offroll manual entry",
+      "implication": "Systems should prioritize data integrations over manual input"
+    },
+    {
+      "id": "INS_03",
+      "insight": "Users drop off when onboarding front-loads too many requirements",
+      "evidence": "Transporter Dashboard and Delivery One verification stacking",
+      "implication": "Time-to-value should be minimized"
+    },
+    {
+      "id": "INS_04",
+      "insight": "Progressive onboarding improves user entry without compromising data collection",
+      "evidence": "UCP and Transporter Dashboard flows",
+      "implication": "Separate access from completeness"
+    },
+    {
+      "id": "INS_05",
+      "insight": "Just-in-time onboarding reduces unnecessary cognitive load",
+      "evidence": "Delivery One international shipping flow",
+      "implication": "Ask only when user intent is clear"
+    },
+    {
+      "id": "INS_06",
+      "insight": "Cross-system dependencies break onboarding continuity",
+      "evidence": "Partner App requiring FI app and HRMS using external tools",
+      "implication": "Unified systems are critical for smooth onboarding"
+    },
+    {
+      "id": "INS_07",
+      "insight": "High-scale onboarding exposes inefficiencies rapidly",
+      "evidence": "HRMS onboarding 500 users taking full day",
+      "implication": "Design must account for operational scale"
+    },
+    {
+      "id": "INS_08",
+      "insight": "Users often provide inaccurate data when fields are irrelevant or unclear",
+      "evidence": "HRMS random field filling (shift, vaccination, etc.)",
+      "implication": "Only collect data that is necessary at that stage"
+    },
+    {
+      "id": "INS_09",
+      "insight": "Visual design choices (like chips vs radio) impact clarity more than aesthetics",
+      "evidence": "Delivery One chip confusion",
+      "implication": "Clarity should be prioritized over modern UI trends"
+    },
+    {
+      "id": "INS_10",
+      "insight": "Branching increases flexibility but also cognitive complexity",
+      "evidence": "Partner App dual flows (E-commerce vs Hyperlocal)",
+      "implication": "Branch only when necessary and guide clearly"
+    },
+    {
+      "id": "INS_11",
+      "insight": "Manual parallel systems indicate core product gaps",
+      "evidence": "HRMS using Google Sheets for tracking",
+      "implication": "System design should eliminate external dependencies"
+    },
+    {
+      "id": "INS_12",
+      "insight": "Users are willing to defer decisions if allowed",
+      "evidence": "Partner App allowing vehicle selection later",
+      "implication": "Flexibility improves onboarding completion"
+    }
+  ]
+}

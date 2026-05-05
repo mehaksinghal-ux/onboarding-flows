@@ -1,0 +1,17 @@
+{
+  "name": "onboarding-flow-generator",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Multi-agent onboarding flow generator",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node server.js",
+    "generate": "node src/index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}

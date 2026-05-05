@@ -1,0 +1,166 @@
+{
+  "onboarding_flows": [
+    {
+      "platform": "WMS (Warehouse Management System)",
+      "onboarding_type": "Client onboarding (internal/assisted)",
+      "steps_count": 5,
+      "steps": [
+        {
+          "step_name": "Partner Details",
+          "fields": ["OMS Partner", "Tenant Name", "Username", "Password"]
+        },
+        {
+          "step_name": "Inventory Configuration",
+          "fields": ["Product Catalog Setup", "Inventory Source", "Inventory Update Method"]
+        },
+        {
+          "step_name": "Channel Setup",
+          "fields": ["Channel Selection", "Channel Mapping"]
+        },
+        {
+          "step_name": "Facility Mapping",
+          "fields": ["City Selection", "Warehouse Mapping"]
+        },
+        {
+          "step_name": "Courier Management",
+          "fields": ["Courier Partner Selection"]
+        }
+      ]
+    },
+    {
+      "platform": "Transporter Dashboard",
+      "onboarding_type": "Self onboarding",
+      "steps_count": 2,
+      "steps": [
+        {
+          "step_name": "Account Creation",
+          "fields": ["Phone (OTP)", "Email (OTP)", "PAN (auto-fetch)"]
+        },
+        {
+          "step_name": "Profile Completion",
+          "fields": ["Company Details", "Financial Details", "GST", "Lane Preferences", "Fleet Size"]
+        }
+      ]
+    },
+    {
+      "platform": "Partner App (FE)",
+      "onboarding_type": "Self onboarding (branching)",
+      "steps_count": 5,
+      "steps": [
+        {
+          "step_name": "Signup",
+          "fields": ["Phone Number (OTP)"]
+        },
+        {
+          "step_name": "Basic Setup",
+          "fields": ["Aadhaar", "Vehicle Type", "Delivery Mode"]
+        },
+        {
+          "step_name": "E-commerce Flow",
+          "fields": ["Payout Model", "Payout Frequency", "Location"]
+        },
+        {
+          "step_name": "Vehicle Setup",
+          "fields": ["Rent EV OR Add Vehicle"]
+        },
+        {
+          "step_name": "Hyperlocal Flow",
+          "fields": ["PAN", "Driving License", "Vehicle Details", "Bank Details"]
+        }
+      ]
+    },
+    {
+      "platform": "Delivery One",
+      "onboarding_type": "Self onboarding (B2B/B2C)",
+      "steps_count": 2,
+      "steps": [
+        {
+          "step_name": "Account Creation",
+          "fields": [
+            "Name",
+            "Phone",
+            "Company Name",
+            "Brand URL",
+            "Orders/Volume per month",
+            "Shipping Regions"
+          ]
+        },
+        {
+          "step_name": "Activation",
+          "fields": ["GST", "GST Number", "OTP"]
+        }
+      ],
+      "post_onboarding": {
+        "trigger": "Place Order",
+        "fields": ["Organization Type", "IEC", "TAN"]
+      }
+    },
+    {
+      "platform": "UCP (Unified Control Panel)",
+      "onboarding_type": "Self onboarding (progressive)",
+      "steps_count": 2,
+      "steps": [
+        {
+          "step_name": "Signup",
+          "fields": ["Name", "Email", "Phone", "Password", "Orders per month"]
+        },
+        {
+          "step_name": "Business Activation",
+          "fields": [
+            "GST OR PAN + Aadhaar",
+            "Business Details",
+            "Address"
+          ]
+        }
+      ]
+    },
+    {
+      "platform": "HRMS Newton",
+      "user_type": "Adhoc / Loader",
+      "onboarding_type": "HR-assisted",
+      "steps_count": 2,
+      "steps": [
+        {
+          "step_name": "Aadhaar Entry",
+          "fields": ["Aadhaar Number"]
+        },
+        {
+          "step_name": "Profile Creation",
+          "fields": []
+        }
+      ],
+      "time_taken": "1 minute",
+      "volume": "200/day"
+    },
+    {
+      "platform": "HRMS Newton",
+      "user_type": "Offroll (Ground Coordinator)",
+      "onboarding_type": "HR-assisted",
+      "steps_count": 3,
+      "steps": [
+        {
+          "step_name": "Basic Details",
+          "fields": ["Center", "Department", "Designation"]
+        },
+        {
+          "step_name": "Verification",
+          "fields": ["Phone", "Email", "Aadhaar", "OTP", "Agency"]
+        },
+        {
+          "step_name": "Additional Details",
+          "fields": [
+            "Name",
+            "DOB",
+            "Gender",
+            "Father Name",
+            "Address",
+            "Reporting Manager",
+            "Emergency Contact"
+          ]
+        }
+      ],
+      "time_taken": "10-15 minutes",
+      "volume": "100/day"
+    }
+  ]
+}

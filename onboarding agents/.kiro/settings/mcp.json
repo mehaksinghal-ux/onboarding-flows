@@ -1,0 +1,18 @@
+{
+  "mcpServers": {
+    "tarmac-storybook": {
+      "command": "npx",
+      "args": ["-y", "storybook-mcp@latest"],
+      "env": {
+        "STORYBOOK_URL": "https://tarmac-storybook-dev.pntrzz.com/storybook/sb/index.json"
+      }
+    },
+    "tarmac-props": {
+      "command": "npx",
+      "args": ["-y", "@delhivery/tarmac-mcp@dev"],
+      "env": {
+        "STORYBOOK_URL": "https://tarmac-storybook-dev.pntrzz.com/storybook/sb"
+      }
+    }
+  }
+}

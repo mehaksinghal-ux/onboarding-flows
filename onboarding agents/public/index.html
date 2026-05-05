@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Onboarding Flow Generator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+    <!-- Header -->
+    <header class="header">
+      <div class="header-inner">
+        <div class="logo">
+          <span class="logo-icon">⚡</span>
+          <h1>Onboarding Flow Generator</h1>
+        </div>
+        <p class="subtitle">Describe the onboarding you want to build. Our 4-agent system will research, architect, wireframe, and optimize it.</p>
+      </div>
+    </header>
+
+    <!-- Input Section -->
+    <section class="input-section">
+      <div class="input-card">
+        <label for="prompt">Describe your onboarding flow</label>
+        <textarea id="prompt" rows="3" placeholder="e.g., Delivery partner onboarding for hyperlocal quick commerce with Aadhaar KYC and branching flows"></textarea>
+
+        <!-- Optional Fields Toggle -->
+        <div class="fields-toggle">
+          <button class="toggle-btn" onclick="toggleFields()" id="toggleFieldsBtn">
+            <span id="toggleIcon">▶</span> Add context (optional)
+          </button>
+        </div>
+
+        <!-- Optional Input Fields -->
+        <div id="optionalFields" class="optional-fields" style="display:none">
+          <div class="fields-grid">
+            <div class="field-group">
+              <label for="field-userType">User Type</label>
+              <select id="field-userType">
+                <option value="">Auto-detect from description</option>
+                <option value="delivery_partner">Delivery Partner / Rider</option>
+                <option value="transporter">Transporter / Fleet Owner</option>
+                <option value="shipper">Shipper / Merchant / Brand</option>
+                <option value="warehouse_client">Warehouse Client (WMS)</option>
+                <option value="employee">Employee / Worker / Loader</option>
+                <option value="business_user">Business User (General)</option>
+              </select>
+            </div>
+            <div class="field-group">
+              <label for="field-onboardingMode">Onboarding Mode</label>
+              <select id="field-onboardingMode">
+                <option value="">Auto-detect</option>
+                <option value="self-service">Self-service</option>
+                <option value="assisted">HR / Ops Assisted</option>
+              </select>
+            </div>
+            <div class="field-group">
+              <label for="field-governmentIds">Government IDs Available</label>
+              <input type="text" id="field-governmentIds" placeholder="e.g., Aadhaar, PAN, GST" />
+            </div>
+            <div class="field-group">
+              <label for="field-volume">Daily Volume</label>
+              <select id="field-volume">
+                <option value="">Not specified</option>
+                <option value="low (1-10/day)">Low (1-10/day)</option>
+                <option value="medium (10-100/day)">Medium (10-100/day)</option>
+                <option value="high (100-500/day)">High (100-500/day)</option>
+                <option value="very high (500+/day)">Very High (500+/day)</option>
+              </select>
+            </div>
+            <div class="field-group full-width">
+              <label for="field-firstValueMoment">First Value Moment</label>
+              <input type="text" id="field-firstValueMoment" placeholder="What should the user be able to do after onboarding? e.g., Start deliveries, Access dashboard" />
+            </div>
+            <div class="field-group full-width">
+              <label for="field-constraints">Additional Constraints</label>
+              <input type="text" id="field-constraints" placeholder="e.g., Low-literacy users, Mobile-first, Regulatory compliance, Progressive onboarding" />
+            </div>
+          </div>
+        </div>
+
+        <div class="input-footer">
+          <div class="examples">
+            <span class="examples-label">Try:</span>
+            <button class="example-chip" onclick="useExample(this)">Shipper B2B with GST</button>
+            <button class="example-chip" onclick="useExample(this)">Delivery partner KYC onboarding</button>
+            <button class="example-chip" onclick="useExample(this)">High-volume employee onboarding</button>
+            <button class="example-chip" onclick="useExample(this)">Transporter fleet onboarding</button>
+            <button class="example-chip" onclick="useExample(this)">Warehouse client WMS setup</button>
+          </div>
+          <button id="generateBtn" class="btn-generate" onclick="generate()">
+            <span class="btn-text">Generate Flow</span>
+            <span class="btn-loader" style="display:none"></span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Results -->
+    <main id="results" class="results" style="display:none">
+
+      <!-- Agent Pipeline Visual -->
+      <div class="pipeline">
+        <div class="pipeline-step done" id="pipe-1">
+          <div class="pipe-num">1</div>
+          <div class="pipe-label">Research</div>
+        </div>
+        <div class="pipe-arrow">→</div>
+        <div class="pipeline-step" id="pipe-2">
+          <div class="pipe-num">2</div>
+          <div class="pipe-label">Architect</div>
+        </div>
+        <div class="pipe-arrow">→</div>
+        <div class="pipeline-step" id="pipe-3">
+          <div class="pipe-num">3</div>
+          <div class="pipe-label">Wireframe</div>
+        </div>
+        <div class="pipe-arrow">→</div>
+        <div class="pipeline-step" id="pipe-4">
+          <div class="pipe-num">4</div>
+          <div class="pipe-label">Optimize</div>
+        </div>
+      </div>
+
+      <!-- Tab Navigation -->
+      <nav class="tabs">
+        <button class="tab active" data-tab="research" onclick="switchTab('research')">🔍 Research</button>
+        <button class="tab" data-tab="flow" onclick="switchTab('flow')">🏗️ Flow</button>
+        <button class="tab" data-tab="wireframes" onclick="switchTab('wireframes')">📱 Wireframes</button>
+        <button class="tab" data-tab="optimization" onclick="switchTab('optimization')">✅ Optimization</button>
+        <button class="tab" data-tab="agents" onclick="switchTab('agents')">🤖 Agent Team</button>
+      </nav>
+
+      <!-- Tab Content -->
+      <div id="tab-research" class="tab-content active"></div>
+      <div id="tab-flow" class="tab-content"></div>
+      <div id="tab-wireframes" class="tab-content"></div>
+      <div id="tab-optimization" class="tab-content"></div>
+      <div id="tab-agents" class="tab-content"></div>
+    </main>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

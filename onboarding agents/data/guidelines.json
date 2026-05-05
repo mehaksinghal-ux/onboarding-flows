@@ -1,0 +1,134 @@
+{
+  "guidelines": [
+    {
+      "id": "GL_INPUT_01",
+      "rule": "Use radio buttons when options are ≤ 4",
+      "rationale": "Improves visibility and reduces interaction cost"
+    },
+    {
+      "id": "GL_INPUT_02",
+      "rule": "Use checkboxes for multi-select instead of creating options like 'Both'",
+      "rationale": "Keeps logic flexible and scalable"
+    },
+    {
+      "id": "GL_INPUT_03",
+      "rule": "Clearly distinguish between single-select and multi-select inputs",
+      "rationale": "Prevents ambiguity in chips and selection components"
+    },
+    {
+      "id": "GL_INPUT_04",
+      "rule": "Avoid dropdowns for small option sets",
+      "rationale": "Reduces clicks and improves discoverability"
+    },
+    {
+      "id": "GL_DATA_01",
+      "rule": "Auto-fetch all possible data from verified sources (Aadhaar, PAN, GST)",
+      "rationale": "Reduces onboarding time drastically"
+    },
+    {
+      "id": "GL_DATA_02",
+      "rule": "Auto-fill dependent fields like city and state from pincode",
+      "rationale": "Reduces manual effort and errors"
+    },
+    {
+      "id": "GL_DATA_03",
+      "rule": "Reuse previously entered or verified data across steps",
+      "rationale": "Avoids redundancy and speeds up onboarding"
+    },
+    {
+      "id": "GL_VERIFY_01",
+      "rule": "Minimize mandatory verifications during signup",
+      "rationale": "Reduces drop-offs at entry point"
+    },
+    {
+      "id": "GL_VERIFY_02",
+      "rule": "Avoid sequential verification flows where possible",
+      "rationale": "Improves onboarding speed"
+    },
+    {
+      "id": "GL_VERIFY_03",
+      "rule": "Avoid redundant verification across multiple steps or systems",
+      "rationale": "Prevents frustration and inefficiency"
+    },
+    {
+      "id": "GL_VERIFY_04",
+      "rule": "Avoid stacking multiple verifications in a single step",
+      "rationale": "Reduces perceived effort"
+    },
+    {
+      "id": "GL_STRUCT_01",
+      "rule": "Limit onboarding steps to a manageable number (~5)",
+      "rationale": "Balances completeness and cognitive load"
+    },
+    {
+      "id": "GL_STRUCT_02",
+      "rule": "Separate account creation from profile or business setup",
+      "rationale": "Improves time-to-value"
+    },
+    {
+      "id": "GL_STRUCT_03",
+      "rule": "Use progressive onboarding instead of forcing full completion upfront",
+      "rationale": "Improves conversion and user comfort"
+    },
+    {
+      "id": "GL_STRUCT_04",
+      "rule": "Use dashboard-driven onboarding for non-critical steps",
+      "rationale": "Makes onboarding feel lightweight"
+    },
+    {
+      "id": "GL_FLOW_01",
+      "rule": "Introduce branching only when flows are fundamentally different",
+      "rationale": "Prevents unnecessary complexity"
+    },
+    {
+      "id": "GL_FLOW_02",
+      "rule": "Avoid cross-app or cross-system onboarding journeys",
+      "rationale": "Maintains flow continuity"
+    },
+    {
+      "id": "GL_FLOW_03",
+      "rule": "Allow users to defer non-critical steps",
+      "rationale": "Improves completion rates"
+    },
+    {
+      "id": "GL_FLOW_04",
+      "rule": "Use just-in-time onboarding for advanced features",
+      "rationale": "Reduces upfront friction"
+    },
+    {
+      "id": "GL_HELP_01",
+      "rule": "Provide contextual helper text for complex or external dependencies",
+      "rationale": "Reduces user confusion"
+    },
+    {
+      "id": "GL_PROGRESS_01",
+      "rule": "Show clear progress indicators during onboarding",
+      "rationale": "Encourages completion"
+    },
+    {
+      "id": "GL_ASYNC_01",
+      "rule": "Provide clear feedback during async verification states",
+      "rationale": "Reduces uncertainty"
+    },
+    {
+      "id": "GL_FIELD_01",
+      "rule": "Remove or defer irrelevant fields during onboarding",
+      "rationale": "Improves speed and reduces cognitive load"
+    },
+    {
+      "id": "GL_SYSTEM_01",
+      "rule": "Unify onboarding, tracking, and ID generation in one system",
+      "rationale": "Eliminates dependency on external tools"
+    },
+    {
+      "id": "GL_SCALE_01",
+      "rule": "Design onboarding for peak scale scenarios",
+      "rationale": "Ensures operational efficiency"
+    },
+    {
+      "id": "GL_USER_01",
+      "rule": "Support assisted onboarding for low-literacy users",
+      "rationale": "Ensures inclusivity and usability"
+    }
+  ]
+}
